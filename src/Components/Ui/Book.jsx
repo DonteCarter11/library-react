@@ -13,7 +13,7 @@ const Book = ({ book }) => {
     image.src = book.url;
     image.onload = () => {
       setTimeout(() => {
-     
+     //comment for git
         setImg(image);
       }, 300)
     }
